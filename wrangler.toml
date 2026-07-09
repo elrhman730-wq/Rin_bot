@@ -1,0 +1,9 @@
+name = "rin-project"
+main = "index.js"
+compatibility_date = "2026-7-9"
+
+[vars]
+BOT_TOKEN = "8566940915:AAFHb8FtGDDwx9LEcQK0trSU1jMeoT_8j20"
+
+[env.production.vars]
+BOT_TOKEN = "8566940915:AAFHb8FtGDDwx9LEcQK0trSU1jMeoT_8j20"
